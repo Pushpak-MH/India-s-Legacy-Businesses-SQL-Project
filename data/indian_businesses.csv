@@ -1,0 +1,93 @@
+business_id,business_name,year_founded,sector_code,state_code,ownership_type,is_listed
+1,Wadia Group,1736,SEC06,MH,Private Conglomerate,No
+2,Forbes & Company,1767,SEC02,MH,Private,Yes
+3,State Bank of India,1806,SEC01,MH,PSU,Yes
+4,P. N. Gadgil Jewellers,1832,SEC09,MH,Private,Yes
+5,The Times Group (BCCL),1838,SEC07,MH,Private,No
+6,Aditya Birla Group,1857,SEC06,MH,Private Conglomerate,No
+7,Greaves Cotton,1859,SEC02,MH,Private,Yes
+8,Bombay Burmah Trading Corp,1863,SEC11,MH,Private,Yes
+9,Tribhovandas Bhimji Zaveri,1864,SEC09,MH,Private,Yes
+10,Shapoorji Pallonji Group,1865,SEC06,MH,Private Conglomerate,No
+11,Tata Group,1868,SEC06,MH,Private Conglomerate,No
+12,Bombay Stock Exchange (BSE),1875,SEC01,MH,Private,Yes
+13,CG Power & Industrial Solutions,1878,SEC02,MH,Private,Yes
+14,Bombay Dyeing,1879,SEC04,MH,Private,Yes
+15,Thomas Cook India,1881,SEC10,MH,Private,Yes
+16,Kirloskar Brothers,1888,SEC02,MH,Private,Yes
+17,Godrej & Boyce,1897,SEC02,MH,Private,No
+18,Indian Hotels Company (Taj),1902,SEC10,MH,Private,Yes
+19,Bank of India,1906,SEC01,MH,PSU,Yes
+20,Cosmos Co-operative Bank,1906,SEC01,MH,Cooperative,No
+21,Central Bank of India,1911,SEC01,MH,PSU,Yes
+22,Union Bank of India,1919,SEC01,MH,PSU,Yes
+23,Kansai Nerolac Paints,1920,SEC14,MH,Private,Yes
+24,Raymond Limited,1925,SEC04,MH,Private,Yes
+25,Cipla,1935,SEC05,MH,Private,Yes
+26,Larsen & Toubro (L&T),1938,SEC02,MH,Private,Yes
+27,Bajaj Auto,1945,SEC13,MH,Private,Yes
+28,Mahindra & Mahindra,1945,SEC13,MH,Private,Yes
+29,Alembic Pharmaceuticals,1907,SEC05,GJ,Private,Yes
+30,Vadilal Industries,1907,SEC03,GJ,Private,Yes
+31,Bank of Baroda,1908,SEC01,GJ,PSU,Yes
+32,Wagh Bakri Tea Group,1915,SEC11,GJ,Private,No
+33,Arvind Limited,1931,SEC04,GJ,Private,Yes
+34,Amul (GCMMF),1946,SEC03,GJ,Cooperative,No
+35,Zydus Lifesciences,1952,SEC05,GJ,Private,Yes
+36,Goa Shipyard Limited,1957,SEC12,GA,PSU,No
+37,E.I.D. Parry (India),1788,SEC03,TN,Private,Yes
+38,Higginbotham's,1844,SEC09,TN,Private,No
+39,The Hindu Group,1878,SEC07,TN,Private,No
+40,Amrutanjan Healthcare,1893,SEC05,TN,Private,Yes
+41,Murugappa Group,1900,SEC06,TN,Private Conglomerate,No
+42,City Union Bank,1904,SEC01,TN,Private,Yes
+43,Indian Bank,1907,SEC01,TN,PSU,Yes
+44,Lakshmi Mills,1910,SEC04,TN,Private,Yes
+45,TVS Group,1911,SEC13,TN,Private Conglomerate,No
+46,Karur Vysya Bank,1916,SEC01,TN,Private,Yes
+47,Tamilnad Mercantile Bank,1921,SEC01,TN,Private,Yes
+48,Pothys,1923,SEC09,TN,Private,No
+49,United Breweries,1857,SEC03,KA,Private,Yes
+50,Canara Bank,1906,SEC01,KA,PSU,Yes
+51,Karnataka Soaps & Detergents,1916,SEC03,KA,PSU,No
+52,Karnataka Bank,1924,SEC01,KA,Private,Yes
+53,MTR Foods,1924,SEC03,KA,Private,No
+54,Hindustan Aeronautics (HAL),1940,SEC12,KA,PSU,Yes
+55,The Muthoot Group,1887,SEC01,KL,Private,Yes
+56,Kalyan Jewellers,1909,SEC09,KL,Private,Yes
+57,CSB Bank,1920,SEC01,KL,Private,Yes
+58,Federal Bank,1931,SEC01,KL,Private,Yes
+59,Singareni Collieries (SCCL),1920,SEC15,TS,PSU,No
+60,RPG Group,1820,SEC06,WB,Private Conglomerate,No
+61,Andrew Yule & Company,1863,SEC02,WB,PSU,Yes
+62,Spencer's Retail,1863,SEC09,WB,Private,Yes
+63,Balmer Lawrie & Co.,1867,SEC02,WB,PSU,Yes
+64,McLeod Russel India,1869,SEC11,WB,Private,Yes
+65,Garden Reach Shipbuilders,1884,SEC12,WB,PSU,Yes
+66,Britannia Industries,1892,SEC03,WB,Private,Yes
+67,CESC Limited,1897,SEC08,WB,Private,Yes
+68,Bengal Chemicals & Pharma,1901,SEC05,WB,PSU,No
+69,ITC Limited,1910,SEC06,WB,Private,Yes
+70,ABP Group,1922,SEC07,WB,Private,No
+71,Berger Paints India,1923,SEC14,WB,Private,Yes
+72,Tata Steel,1907,SEC15,JH,Private,Yes
+73,Orissa Minerals Dev. Co.,1918,SEC15,OD,PSU,Yes
+74,Shree Baidyanath Ayurved,1917,SEC05,BR,Private,No
+75,Mohan Meakin,1855,SEC03,HP,Private,Yes
+76,Dabur India,1884,SEC03,UP,Private,Yes
+77,DCM Shriram,1889,SEC06,DL,Private,Yes
+78,Punjab National Bank,1894,SEC01,DL,PSU,Yes
+79,Hamdard Laboratories India,1906,SEC05,DL,Private,No
+80,Punjab & Sind Bank,1908,SEC01,DL,PSU,Yes
+81,J.K. Organisation,1918,SEC06,UP,Private Conglomerate,No
+82,MDH Spices,1919,SEC03,DL,Private,No
+83,Nainital Bank,1922,SEC01,UK,Private,No
+84,Gita Press,1923,SEC07,UP,Private,No
+85,Haldiram's,1937,SEC03,RJ,Private,No
+86,Jammu & Kashmir Bank,1938,SEC01,JK,PSU,Yes
+87,Hero Cycles (Hero Group),1956,SEC13,PB,Private,No
+88,Grasim Industries,1947,SEC04,MP,Private,Yes
+89,Dainik Bhaskar Group,1958,SEC07,MP,Private,Yes
+90,Assam Company India,1839,SEC11,AS,Private,No
+91,Assam Oil (Digboi Refinery),1901,SEC08,AS,PSU,No
+92,Oil India Limited,1959,SEC08,AS,PSU,Yes

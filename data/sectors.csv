@@ -1,0 +1,16 @@
+sector_code,sector_name,industry_group
+SEC01,Banking & Finance,Financial Services
+SEC02,Manufacturing & Engineering,Industrial & Manufacturing
+SEC03,FMCG & Food,Consumer & Retail
+SEC04,Textiles & Apparel,Industrial & Manufacturing
+SEC05,Pharmaceuticals & Healthcare,Healthcare & Chemicals
+SEC06,Conglomerate,Diversified
+SEC07,Media & Publishing,Services & Infrastructure
+SEC08,Energy & Utilities,Services & Infrastructure
+SEC09,Retail & Jewellery,Consumer & Retail
+SEC10,Hospitality & Tourism,Services & Infrastructure
+SEC11,Tea & Plantations,Agriculture & Resources
+SEC12,Defence & Shipbuilding,Industrial & Manufacturing
+SEC13,Automotive & Transport,Industrial & Manufacturing
+SEC14,Chemicals & Paints,Healthcare & Chemicals
+SEC15,Mining & Metals,Agriculture & Resources

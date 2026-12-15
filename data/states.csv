@@ -1,0 +1,21 @@
+state_code,state_name,zone
+MH,Maharashtra,West
+GJ,Gujarat,West
+GA,Goa,West
+TN,Tamil Nadu,South
+KA,Karnataka,South
+KL,Kerala,South
+TS,Telangana,South
+WB,West Bengal,East
+JH,Jharkhand,East
+OD,Odisha,East
+BR,Bihar,East
+DL,Delhi,North
+UP,Uttar Pradesh,North
+RJ,Rajasthan,North
+PB,Punjab,North
+HP,Himachal Pradesh,North
+UK,Uttarakhand,North
+JK,Jammu & Kashmir,North
+MP,Madhya Pradesh,Central
+AS,Assam,North-East
