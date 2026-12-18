@@ -2,14 +2,6 @@
 
 An end-to-end data analytics project combining a normalized **3NF MySQL relational database**, **10 analytical SQL queries**, and an interactive **Power BI Desktop dashboard** exploring 92 of India's oldest surviving legacy businesses across 20 states/UTs and 15 industry sectors.
 
----
-
-## Dashboard Preview
-
-![India's Legacy Businesses Power BI Dashboard](powerbi/dashboard_preview.png)
-
----
-
 ## Project Overview
 
 This project examines the longevity, sector resilience, founding eras, and regional distribution of Indian companies founded between **1736 and 1959**—demonstrating the full analytics workflow from relational schema design and SQL querying to interactive executive visualization in Power BI.
