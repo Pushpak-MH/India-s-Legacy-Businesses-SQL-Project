@@ -1,26 +1,32 @@
-# Indian Legacy Businesses Relational SQL Analysis
+# India's Legacy Businesses — SQL & Power BI Analysis (1736–1959)
 
-This is an end-to-end MySQL database of Legacy Indian Companies — a curated sample of **92 prominent companies** (founded between **1736 and 1959**) across **20 states/UTs** and **15 sectors**.
-
-## Objective
-
-Long-surviving enterprises reveal which sectors, geographic hubs, and ownership structures withstand centuries of economic and regulatory shifts. Inspired by global corporate longevity studies.
+An end-to-end data analytics project combining a normalized **3NF MySQL relational database**, **10 analytical SQL queries**, and an interactive **Power BI Desktop dashboard** exploring 92 of India's oldest surviving legacy businesses across 20 states/UTs and 15 industry sectors.
 
 ---
 
-## What This Project Shows
+## Dashboard Preview
 
-- **Normalized Relational Schema (`project_mysql.sql`):** Three linked tables—`indian_businesses`, `sectors`, and `states`—using `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, and `CHECK` constraints to keep data clean and consistent.
-- **Sector \& Longevity Analysis:** Evaluates founding-year spans, average company age (as of 2026), pre-1850 pioneers (led by the **Wadia Group**, founded in 1736), and top sectors (led by **Banking \& Finance** with 20 companies / 21.7%).
-- **Geographic \& Historical Era Trends:** Compares zonal and state-level concentration (led by the **West Zone** and **Maharashtra**) alongside historical founding eras (`CASE WHEN`).
-- **Ownership \& Market Listing Insights:** Uses Common Table Expressions (`WITH`) and window functions (`RANK() OVER (PARTITION BY ...)`) to compare `Private`, `PSU`, `Private Conglomerate`, and `Cooperative` enterprises and their public listing rates.
+![India's Legacy Businesses Power BI Dashboard](powerbi/dashboard_preview.png)
 
 ---
 
-## Project Files
+## Project Overview
 
-- `project_mysql.sql` — Database creation, schema constraints, data inserts, and 10 analytical SQL queries.
+This project examines the longevity, sector resilience, founding eras, and regional distribution of Indian companies founded between **1736 and 1959**—demonstrating the full analytics workflow from relational schema design and SQL querying to interactive executive visualization in Power BI.
+
+### Key Highlights
+- **Database:** 3NF relational MySQL schema (`indian_businesses`, `sectors`, `states`) enforcing `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, and `CHECK` constraints.
+- **SQL Analysis:** 10 analytical queries using multi-table `INNER JOIN`s, `GROUP BY` / `HAVING`, `CASE WHEN` era segmentation, CTEs (`WITH`), and `RANK()` window functions.
+- **Power BI Dashboard:** Star Schema data model, Power Query cleaning (header promotion and type formatting), calculated `Founding Era` column, KPI cards, bar/column charts with data labels, and an interactive tile slicer.
 
 ---
 
-## 
+## Key Findings
+
+- **92 Legacy Businesses** spanning **15 Industry Sectors** and **20 States/UTs**.
+- **Top Sector:** Banking & Finance leads with **20 companies (21.7%)**, followed by FMCG & Food, Conglomerates, and Manufacturing & Engineering.
+- **Peak Founding Era:** **1901–1947** accounts for the largest share (**54.3%**), followed by **1850–1900**.
+- **Regional Concentration:** **West** and **South** zones hold the highest concentration of legacy enterprises.
+## Power BI Interactive Dashboard
+
+![India's Legacy Businesses Power BI Dashboard](Power%20BI%20Project.png)
